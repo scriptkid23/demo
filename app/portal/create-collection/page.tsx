@@ -1,6 +1,6 @@
 "use client";
 
-import { FileText, Eye, Save } from "lucide-react";
+import { FileText, Save } from "lucide-react";
 
 export default function CreateCollectionPage() {
   return (

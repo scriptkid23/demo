@@ -1,5 +1,4 @@
 "use client";
-import { ConnectWalletCard } from "@/components/ui/connect-wallet-card";
 
 export default function Home() {
   return (
